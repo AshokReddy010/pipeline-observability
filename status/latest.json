@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:17:19.953434+00:00",
+ "generated_at": "2026-12-04T09:40:03.088520+00:00",
  "overall": "pass",
  "sources": [
   {
@@ -9,32 +9,32 @@
    "cadence": "continuously, every minute",
    "freshness_sla_hours": 2.0,
    "status": "pass",
-   "live_freshness_hours": 0.16,
-   "last_run": "2026-12-03T17:17:07.884946+00:00",
+   "live_freshness_hours": 0.1,
+   "last_run": "2026-12-04T09:39:59.519387+00:00",
    "latest": {
-    "partition": "2026-12-03T17:00Z",
-    "rows": 200,
+    "partition": "2026-12-04T09:00Z",
+    "rows": 275,
     "status": "pass",
     "checks": [
      {
-      "message": "fetched 200 rows in 0.0s",
+      "message": "fetched 275 rows in 0.1s",
       "monitor": "availability",
       "status": "pass",
-      "value": 0.026
+      "value": 0.094
      },
      {
       "expected": "<= 2.0h",
-      "message": "newest record is 9 min old",
+      "message": "newest record is 6 min old",
       "monitor": "freshness",
       "status": "pass",
-      "value": 0.155
+      "value": 0.1
      },
      {
-      "expected": "151..312",
-      "message": "200 rows vs a typical 232 (recent runs); z = -1.2",
+      "expected": "150..311",
+      "message": "275 rows vs a typical 230 (recent runs); z = +1.7",
       "monitor": "volume",
       "status": "pass",
-      "value": 200
+      "value": 275
      },
      {
       "message": "14 columns, unchanged",
@@ -54,28 +54,20 @@
      },
      {
       "expected": "< 0.2",
-      "message": "largest shift: depth_km (PSI 0.08)",
+      "message": "largest shift: mag (PSI 0.15)",
       "monitor": "distribution",
       "status": "pass",
-      "target": "depth_km",
-      "value": 0.0825
+      "target": "mag",
+      "value": 0.1514
      }
     ],
     "error": null,
-    "fetch_seconds": 0.026
+    "fetch_seconds": 0.094
    },
    "uptime_7d": 1.0,
-   "uptime_30d": 0.9747,
-   "runs_total": 256,
+   "uptime_30d": 0.9744,
+   "runs_total": 257,
    "runs": [
-    {
-     "t": "2026-10-23T17:05:05.846243+00:00",
-     "p": "2026-10-23T17:00Z",
-     "s": "pass",
-     "rows": 228,
-     "f": 0.095,
-     "b": 0
-    },
     {
      "t": "2026-10-23T21:23:29.815521+00:00",
      "p": "2026-10-23T21:00Z",
@@ -1027,6 +1019,14 @@
      "rows": 200,
      "f": 0.155,
      "b": 0
+    },
+    {
+     "t": "2026-12-04T09:39:59.519387+00:00",
+     "p": "2026-12-04T09:00Z",
+     "s": "pass",
+     "rows": 275,
+     "f": 0.1,
+     "b": 0
     }
    ],
    "open_incidents": 0
@@ -1038,25 +1038,25 @@
    "cadence": "daily, usually within a day",
    "freshness_sla_hours": 54.0,
    "status": "pass",
-   "live_freshness_hours": 17.29,
-   "last_run": "2026-12-03T17:17:07.884946+00:00",
+   "live_freshness_hours": 9.67,
+   "last_run": "2026-12-04T09:39:59.519387+00:00",
    "latest": {
-    "partition": "2026-12-02",
+    "partition": "2026-12-03",
     "rows": 1000,
     "status": "pass",
     "checks": [
      {
-      "message": "fetched 1,000 rows in 0.0s",
+      "message": "fetched 1,000 rows in 0.2s",
       "monitor": "availability",
       "status": "pass",
-      "value": 0.012
+      "value": 0.166
      },
      {
       "expected": "<= 54.0h",
-      "message": "newest record is 17.3 h old",
+      "message": "newest record is 9.7 h old",
       "monitor": "freshness",
       "status": "pass",
-      "value": 17.286
+      "value": 9.667
      },
      {
       "expected": "850..1,150",
@@ -1077,19 +1077,19 @@
      },
      {
       "expected": "< 0.2",
-      "message": "largest shift: views (PSI 0.01)",
+      "message": "largest shift: views (PSI 0.02)",
       "monitor": "distribution",
       "status": "pass",
       "target": "views",
-      "value": 0.0126
+      "value": 0.0161
      }
     ],
     "error": null,
-    "fetch_seconds": 0.012
+    "fetch_seconds": 0.166
    },
    "uptime_7d": 1.0,
    "uptime_30d": 1.0,
-   "runs_total": 74,
+   "runs_total": 75,
    "runs": [
     {
      "t": "2026-09-18T06:00:00+00:00",
@@ -1682,6 +1682,14 @@
      "rows": 1000,
      "f": 17.286,
      "b": 0
+    },
+    {
+     "t": "2026-12-04T09:39:59.519387+00:00",
+     "p": "2026-12-03",
+     "s": "pass",
+     "rows": 1000,
+     "f": 9.667,
+     "b": 0
     }
    ],
    "open_incidents": 0
@@ -1693,7 +1701,7 @@
    "cadence": "daily, about 7 days behind",
    "freshness_sla_hours": 240,
    "status": "pass",
-   "live_freshness_hours": 209.49,
+   "live_freshness_hours": 225.87,
    "last_run": "2026-12-03T17:17:07.884946+00:00",
    "latest": {
     "partition": "2026-11-24",
