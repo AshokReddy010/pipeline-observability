@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T09:32:06.549876+00:00",
- "overall": "pass",
+ "generated_at": "2026-12-18T17:42:42.608386+00:00",
+ "overall": "warn",
  "sources": [
   {
    "name": "usgs_earthquakes",
@@ -9,32 +9,32 @@
    "cadence": "continuously, every minute",
    "freshness_sla_hours": 2.0,
    "status": "pass",
-   "live_freshness_hours": 0.07,
-   "last_run": "2026-12-18T09:32:04.414575+00:00",
+   "live_freshness_hours": 0.13,
+   "last_run": "2026-12-18T17:42:32.630448+00:00",
    "latest": {
-    "partition": "2026-12-18T09:00Z",
-    "rows": 212,
+    "partition": "2026-12-18T17:00Z",
+    "rows": 172,
     "status": "pass",
     "checks": [
      {
-      "message": "fetched 212 rows in 0.1s",
+      "message": "fetched 172 rows in 0.0s",
       "monitor": "availability",
       "status": "pass",
-      "value": 0.053
+      "value": 0.033
      },
      {
       "expected": "<= 2.0h",
-      "message": "newest record is 4 min old",
+      "message": "newest record is 8 min old",
       "monitor": "freshness",
       "status": "pass",
-      "value": 0.066
+      "value": 0.131
      },
      {
-      "expected": "150..302",
-      "message": "212 rows vs a typical 226 (recent runs); z = -0.6",
+      "expected": "158..292",
+      "message": "172 rows vs a typical 225 (recent runs); z = -2.4",
       "monitor": "volume",
       "status": "pass",
-      "value": 212
+      "value": 172
      },
      {
       "message": "14 columns, unchanged",
@@ -54,28 +54,20 @@
      },
      {
       "expected": "< 0.2",
-      "message": "largest shift: mag (PSI 0.04)",
+      "message": "largest shift: depth_km (PSI 0.08)",
       "monitor": "distribution",
       "status": "pass",
-      "target": "mag",
-      "value": 0.0361
+      "target": "depth_km",
+      "value": 0.0797
      }
     ],
     "error": null,
-    "fetch_seconds": 0.053
+    "fetch_seconds": 0.033
    },
    "uptime_7d": 1.0,
    "uptime_30d": 0.9851,
-   "runs_total": 286,
+   "runs_total": 287,
    "runs": [
-    {
-     "t": "2026-10-31T12:24:57.464667+00:00",
-     "p": "2026-10-31T12:00Z",
-     "s": "pass",
-     "rows": 220,
-     "f": 0.414,
-     "b": 0
-    },
     {
      "t": "2026-10-31T19:16:44.285445+00:00",
      "p": "2026-10-31T19:00Z",
@@ -1027,6 +1019,14 @@
      "rows": 212,
      "f": 0.066,
      "b": 0
+    },
+    {
+     "t": "2026-12-18T17:42:32.630448+00:00",
+     "p": "2026-12-18T17:00Z",
+     "s": "pass",
+     "rows": 172,
+     "f": 0.131,
+     "b": 0
     }
    ],
    "open_incidents": 0
@@ -1038,7 +1038,7 @@
    "cadence": "daily, usually within a day",
    "freshness_sla_hours": 54.0,
    "status": "pass",
-   "live_freshness_hours": 9.54,
+   "live_freshness_hours": 17.71,
    "last_run": "2026-12-18T09:32:04.414575+00:00",
    "latest": {
     "partition": "2026-12-17",
@@ -1804,33 +1804,33 @@
    "homepage": "https://data.cityofchicago.org/d/ijzp-q8t2",
    "cadence": "daily, about 7 days behind",
    "freshness_sla_hours": 240,
-   "status": "pass",
-   "live_freshness_hours": 225.59,
-   "last_run": "2026-12-17T12:59:04.818884+00:00",
+   "status": "warn",
+   "live_freshness_hours": 209.75,
+   "last_run": "2026-12-18T17:42:32.630448+00:00",
    "latest": {
-    "partition": "2026-12-08",
-    "rows": 492,
-    "status": "pass",
+    "partition": "2026-12-09",
+    "rows": 503,
+    "status": "warn",
     "checks": [
      {
-      "message": "fetched 492 rows in 6.0s",
+      "message": "fetched 503 rows in 9.2s",
       "monitor": "availability",
       "status": "pass",
-      "value": 6.003
+      "value": 9.15
      },
      {
       "expected": "<= 240h",
-      "message": "newest record is 8.5 days old",
+      "message": "newest record is 8.7 days old",
       "monitor": "freshness",
       "status": "pass",
-      "value": 205.035
+      "value": 209.742
      },
      {
-      "expected": "487..658",
-      "message": "492 rows vs a typical 572 (same weekday); z = -2.8",
+      "expected": "516..721",
+      "message": "503 rows vs a typical 618 (same weekday); z = -3.4",
       "monitor": "volume",
-      "status": "pass",
-      "value": 492
+      "status": "warn",
+      "value": 503
      },
      {
       "message": "23 columns, unchanged",
@@ -1850,19 +1850,19 @@
      },
      {
       "expected": "< 0.2",
-      "message": "largest shift: primary_type (PSI 0.06)",
+      "message": "largest shift: district (PSI 0.09)",
       "monitor": "distribution",
       "status": "pass",
-      "target": "primary_type",
-      "value": 0.0558
+      "target": "district",
+      "value": 0.0859
      }
     ],
     "error": null,
-    "fetch_seconds": 6.003
+    "fetch_seconds": 9.15
    },
    "uptime_7d": 1.0,
-   "uptime_30d": 0.9355,
-   "runs_total": 91,
+   "uptime_30d": 0.9375,
+   "runs_total": 92,
    "runs": [
     {
      "t": "2026-09-18T00:00:00+00:00",
@@ -2590,6 +2590,14 @@
      "s": "pass",
      "rows": 492,
      "f": 205.035,
+     "b": 0
+    },
+    {
+     "t": "2026-12-18T17:42:32.630448+00:00",
+     "p": "2026-12-09",
+     "s": "warn",
+     "rows": 503,
+     "f": 209.742,
      "b": 0
     }
    ],
