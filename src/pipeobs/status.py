@@ -7,7 +7,7 @@ never open incidents.
 
 from __future__ import annotations
 
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 from .sources import SOURCES
@@ -59,7 +59,7 @@ def live_freshness(rec: dict[str, Any] | None, now: datetime) -> float | None:
 
 
 def build_status(store: Store, now: datetime | None = None) -> dict[str, Any]:
-    now = now or datetime.now(timezone.utc)
+    now = now or datetime.now(UTC)
     sources, all_incidents = [], []
     for name, src in SOURCES.items():
         hist = store.load(name)
@@ -148,5 +148,5 @@ def _hours(a: str, b: str) -> float:
 
 def _plus(rec: dict[str, Any] | None, hours: float) -> str:
     if not rec or not rec.get("newest_event"):
-        return datetime.now(timezone.utc).isoformat()
+        return datetime.now(UTC).isoformat()
     return (datetime.fromisoformat(rec["newest_event"]) + timedelta(hours=hours)).isoformat()

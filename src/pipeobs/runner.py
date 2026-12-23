@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import logging
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 from .monitors import evaluate, run_status
@@ -68,7 +68,7 @@ def run_all(
     backfill_days: int = 0,
     backfill_if_empty: int = 0,
 ) -> dict[str, list[dict[str, Any]]]:
-    now = now or datetime.now(timezone.utc)
+    now = now or datetime.now(UTC)
     out = {}
     for name in names or list(SOURCES):
         src = SOURCES[name]

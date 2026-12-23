@@ -1,20 +1,19 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pipeline-observability"
-version = "1.0.0"
+version = "1.1.0"
 description = "Data observability for real public feeds: freshness, volume, schema, completeness and drift monitors with incidents, alerts and a live status page."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "Ashok Reddy" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["pandas>=2.0", "numpy>=1.24"]
 keywords = ["data observability", "monitoring", "anomaly detection", "data quality", "data engineering"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
   "Topic :: Database",
   "Intended Audience :: Developers",
 ]
@@ -38,13 +37,13 @@ addopts = "-q"
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM"]
 ignore = ["E501", "B023"]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 ignore_missing_imports = true
 warn_unused_ignores = false

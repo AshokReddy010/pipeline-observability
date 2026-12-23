@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 from collections.abc import Callable
 from dataclasses import dataclass, field
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta
 from typing import Any
 
 import pandas as pd
@@ -203,9 +203,7 @@ def backfill_wiki(now: datetime, days: int) -> list[Batch]:
     for back in range(days + 1, 1, -1):
         d = (now - timedelta(days=back)).date()
         try:
-            b = _wiki_day(
-                d, datetime.combine(d + timedelta(days=1), datetime.min.time(), timezone.utc) + timedelta(hours=6)
-            )
+            b = _wiki_day(d, datetime.combine(d + timedelta(days=1), datetime.min.time(), UTC) + timedelta(hours=6))
             out.append(b)
         except FetchError:
             continue
@@ -276,7 +274,7 @@ def backfill_chicago(now: datetime, days: int) -> list[Batch]:
     out = []
     for back in range(days, 0, -1):
         d = latest - timedelta(days=back)
-        out.append(_chicago_day(d, datetime.combine(d + timedelta(days=8), datetime.min.time(), timezone.utc)))
+        out.append(_chicago_day(d, datetime.combine(d + timedelta(days=8), datetime.min.time(), UTC)))
     return out
 
 

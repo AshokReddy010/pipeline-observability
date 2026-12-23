@@ -1,11 +1,11 @@
 """Fixtures shaped exactly like the real feeds' payloads (USGS GeoJSON, Wikimedia REST, Socrata JSON)."""
 
 import random
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 
 import pytest
 
-NOW = datetime(2026, 10, 18, 12, 0, tzinfo=timezone.utc)
+NOW = datetime(2026, 10, 18, 12, 0, tzinfo=UTC)
 
 
 def usgs_doc(n=300, seed=1, now=NOW, drop=(), extra=None, span_hours=24):
