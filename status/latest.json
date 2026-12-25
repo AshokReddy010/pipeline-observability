@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:42:55.114272+00:00",
+ "generated_at": "2026-12-25T01:18:29.418171+00:00",
  "overall": "warn",
  "sources": [
   {
@@ -9,32 +9,32 @@
    "cadence": "continuously, every minute",
    "freshness_sla_hours": 2.0,
    "status": "pass",
-   "live_freshness_hours": 0.32,
-   "last_run": "2026-12-24T18:42:53.991073+00:00",
+   "live_freshness_hours": 0.28,
+   "last_run": "2026-12-25T01:18:27.388216+00:00",
    "latest": {
-    "partition": "2026-12-24T18:00Z",
-    "rows": 243,
+    "partition": "2026-12-25T01:00Z",
+    "rows": 225,
     "status": "pass",
     "checks": [
      {
-      "message": "fetched 243 rows in 0.1s",
+      "message": "fetched 225 rows in 0.1s",
       "monitor": "availability",
       "status": "pass",
-      "value": 0.08
+      "value": 0.116
      },
      {
       "expected": "<= 2.0h",
-      "message": "newest record is 19 min old",
+      "message": "newest record is 16 min old",
       "monitor": "freshness",
       "status": "pass",
-      "value": 0.322
+      "value": 0.275
      },
      {
-      "expected": "156..271",
-      "message": "243 rows vs a typical 214 (recent runs); z = +1.5",
+      "expected": "153..274",
+      "message": "225 rows vs a typical 214 (recent runs); z = +0.6",
       "monitor": "volume",
       "status": "pass",
-      "value": 243
+      "value": 225
      },
      {
       "message": "14 columns, unchanged",
@@ -54,28 +54,20 @@
      },
      {
       "expected": "< 0.2",
-      "message": "largest shift: mag (PSI 0.04)",
+      "message": "largest shift: mag (PSI 0.03)",
       "monitor": "distribution",
       "status": "pass",
       "target": "mag",
-      "value": 0.0442
+      "value": 0.0322
      }
     ],
     "error": null,
-    "fetch_seconds": 0.08
+    "fetch_seconds": 0.116
    },
    "uptime_7d": 1.0,
    "uptime_30d": 1.0,
-   "runs_total": 309,
+   "runs_total": 310,
    "runs": [
-    {
-     "t": "2026-11-07T19:25:34.348540+00:00",
-     "p": "2026-11-07T19:00Z",
-     "s": "pass",
-     "rows": 173,
-     "f": 0.126,
-     "b": 0
-    },
     {
      "t": "2026-11-08T00:34:09.441704+00:00",
      "p": "2026-11-08T00:00Z",
@@ -1027,6 +1019,14 @@
      "rows": 243,
      "f": 0.322,
      "b": 0
+    },
+    {
+     "t": "2026-12-25T01:18:27.388216+00:00",
+     "p": "2026-12-25T01:00Z",
+     "s": "pass",
+     "rows": 225,
+     "f": 0.275,
+     "b": 0
     }
    ],
    "open_incidents": 0
@@ -1038,7 +1038,7 @@
    "cadence": "daily, usually within a day",
    "freshness_sla_hours": 54.0,
    "status": "pass",
-   "live_freshness_hours": 18.72,
+   "live_freshness_hours": 25.31,
    "last_run": "2026-12-24T10:17:39.437273+00:00",
    "latest": {
     "partition": "2026-12-23",
@@ -1853,7 +1853,7 @@
    "cadence": "daily, about 7 days behind",
    "freshness_sla_hours": 240,
    "status": "warn",
-   "live_freshness_hours": 211.0,
+   "live_freshness_hours": 217.59,
    "last_run": "2026-12-24T18:42:53.991073+00:00",
    "latest": {
     "partition": "2026-12-15",
@@ -1909,7 +1909,7 @@
     "fetch_seconds": 0.178
    },
    "uptime_7d": 0.875,
-   "uptime_30d": 0.9118,
+   "uptime_30d": 0.9091,
    "runs_total": 99,
    "runs": [
     {
