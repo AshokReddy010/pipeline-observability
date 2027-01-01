@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T21:23:33.058741+00:00",
- "overall": "warn",
+ "generated_at": "2027-01-01T06:49:58.703533+00:00",
+ "overall": "fail",
  "sources": [
   {
    "name": "usgs_earthquakes",
@@ -8,33 +8,33 @@
    "homepage": "https://earthquake.usgs.gov/earthquakes/feed/",
    "cadence": "continuously, every minute",
    "freshness_sla_hours": 2.0,
-   "status": "warn",
-   "live_freshness_hours": 0.09,
-   "last_run": "2026-12-31T21:23:31.524970+00:00",
+   "status": "pass",
+   "live_freshness_hours": 0.48,
+   "last_run": "2027-01-01T06:49:56.188516+00:00",
    "latest": {
-    "partition": "2026-12-31T21:00Z",
-    "rows": 223,
-    "status": "warn",
+    "partition": "2027-01-01T06:00Z",
+    "rows": 194,
+    "status": "pass",
     "checks": [
      {
-      "message": "fetched 223 rows in 0.0s",
+      "message": "fetched 194 rows in 0.1s",
       "monitor": "availability",
       "status": "pass",
-      "value": 0.047
+      "value": 0.082
      },
      {
       "expected": "<= 2.0h",
-      "message": "newest record is 5 min old",
+      "message": "newest record is 28 min old",
       "monitor": "freshness",
       "status": "pass",
-      "value": 0.089
+      "value": 0.475
      },
      {
-      "expected": "135..295",
-      "message": "223 rows vs a typical 215 (recent runs); z = +0.3",
+      "expected": "147..293",
+      "message": "194 rows vs a typical 220 (recent runs); z = -1.1",
       "monitor": "volume",
       "status": "pass",
-      "value": 223
+      "value": 194
      },
      {
       "message": "14 columns, unchanged",
@@ -54,28 +54,20 @@
      },
      {
       "expected": "< 0.2",
-      "message": "largest shift: mag (PSI 0.20)",
+      "message": "largest shift: depth_km (PSI 0.15)",
       "monitor": "distribution",
-      "status": "warn",
-      "target": "mag",
-      "value": 0.2005
+      "status": "pass",
+      "target": "depth_km",
+      "value": 0.1543
      }
     ],
     "error": null,
-    "fetch_seconds": 0.047
+    "fetch_seconds": 0.082
    },
    "uptime_7d": 1.0,
    "uptime_30d": 1.0,
-   "runs_total": 331,
+   "runs_total": 332,
    "runs": [
-    {
-     "t": "2026-11-15T06:26:36.920324+00:00",
-     "p": "2026-11-15T06:00Z",
-     "s": "warn",
-     "rows": 204,
-     "f": 0.28,
-     "b": 0
-    },
     {
      "t": "2026-11-15T16:20:23.441999+00:00",
      "p": "2026-11-15T16:00Z",
@@ -1027,6 +1019,14 @@
      "rows": 223,
      "f": 0.089,
      "b": 0
+    },
+    {
+     "t": "2027-01-01T06:49:56.188516+00:00",
+     "p": "2027-01-01T06:00Z",
+     "s": "pass",
+     "rows": 194,
+     "f": 0.475,
+     "b": 0
     }
    ],
    "open_incidents": 0
@@ -1038,25 +1038,25 @@
    "cadence": "daily, usually within a day",
    "freshness_sla_hours": 54.0,
    "status": "pass",
-   "live_freshness_hours": 21.39,
-   "last_run": "2026-12-31T06:16:05.153264+00:00",
+   "live_freshness_hours": 6.83,
+   "last_run": "2027-01-01T06:49:56.188516+00:00",
    "latest": {
-    "partition": "2026-12-30",
+    "partition": "2026-12-31",
     "rows": 1000,
     "status": "pass",
     "checks": [
      {
-      "message": "fetched 1,000 rows in 0.1s",
+      "message": "fetched 1,000 rows in 0.3s",
       "monitor": "availability",
       "status": "pass",
-      "value": 0.062
+      "value": 0.282
      },
      {
       "expected": "<= 54.0h",
-      "message": "newest record is 6.3 h old",
+      "message": "newest record is 6.8 h old",
       "monitor": "freshness",
       "status": "pass",
-      "value": 6.268
+      "value": 6.832
      },
      {
       "expected": "850..1,150",
@@ -1081,15 +1081,15 @@
       "monitor": "distribution",
       "status": "pass",
       "target": "views",
-      "value": 0.0123
+      "value": 0.0089
      }
     ],
     "error": null,
-    "fetch_seconds": 0.062
+    "fetch_seconds": 0.282
    },
    "uptime_7d": 1.0,
    "uptime_30d": 1.0,
-   "runs_total": 101,
+   "runs_total": 102,
    "runs": [
     {
      "t": "2026-09-18T06:00:00+00:00",
@@ -1898,6 +1898,14 @@
      "rows": 1000,
      "f": 6.268,
      "b": 0
+    },
+    {
+     "t": "2027-01-01T06:49:56.188516+00:00",
+     "p": "2026-12-31",
+     "s": "pass",
+     "rows": 1000,
+     "f": 6.832,
+     "b": 0
     }
    ],
    "open_incidents": 0
@@ -1908,8 +1916,8 @@
    "homepage": "https://data.cityofchicago.org/d/ijzp-q8t2",
    "cadence": "daily, about 7 days behind",
    "freshness_sla_hours": 240,
-   "status": "pass",
-   "live_freshness_hours": 237.46,
+   "status": "fail",
+   "live_freshness_hours": 246.9,
    "last_run": "2026-12-30T16:58:58.874755+00:00",
    "latest": {
     "partition": "2026-12-21",
@@ -2809,10 +2817,21 @@
      "b": 0
     }
    ],
-   "open_incidents": 0
+   "open_incidents": 1
   }
  ],
  "incidents": [
+  {
+   "source": "chicago_crimes",
+   "monitor": "freshness",
+   "started": "2026-12-31T23:56:00+00:00",
+   "last_seen": "2027-01-01T06:49:58.703533+00:00",
+   "runs": 0,
+   "resolved": null,
+   "backfill": false,
+   "first_message": "no new data within the SLA",
+   "last_message": "newest record is 246.9 h old (SLA 240 h)"
+  },
   {
    "source": "chicago_crimes",
    "monitor": "availability",
@@ -2893,5 +2912,5 @@
   }
  ],
  "mttr_hours_30d": 14.18,
- "incidents_30d": 3
+ "incidents_30d": 4
 }
